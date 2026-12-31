@@ -161,3 +161,7 @@ To use another LLM provider, uncomment its package in `requirements.txt`, instal
 - Pages that need JavaScript or a login, or that block scrapers, may return little or no content.
 - The critic's feedback is shown to you but is not used to revise the report automatically.
 - Reports are AI-generated. Check important claims against the cited sources.
+
+## Live here:
+
+https://insightforge-multiagentresearchsystem.streamlit.app/
